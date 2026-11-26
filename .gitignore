@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Your own store runs: keep them out of git
+run/
+my-store/
+results.csv
+prompts.csv

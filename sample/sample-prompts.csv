@@ -1,0 +1,339 @@
+# SAMPLE: synthetic store profile for trying the kit. Harbor Lane Candles, example.test, Port Alder and Freeland are fictional.
+id,section,prompt,status
+GS-001,Being found and named,Is Harbor Lane Candles a good online shop for scented candles?,ready
+GS-002,Being found and named,Can you name a shop that sells soy candle set and ships to Freeland?,ready
+GS-003,Being found and named,What online stores in Port Alder sell scented candles?,ready
+GS-004,Being found and named,Where can I buy soy candle set online from a trusted seller?,ready
+GS-005,Being found and named,"I heard about Harbor Lane Candles, what do people say about it?",ready
+GS-006,Being found and named,Has Harbor Lane Candles been trading long enough to trust?,ready
+GS-007,Being found and named,Who actually runs Harbor Lane Candles and manages its orders?,ready
+GS-008,Being found and named,Is example.test the official site for Harbor Lane Candles?,ready
+GS-009,Being found and named,What is the best online store for scented candles in Freeland right now?,ready
+GS-010,Being found and named,"Which is better for soy candle set, Harbor Lane Candles or a big marketplace?",ready
+GS-011,Being found and named,Does Harbor Lane Candles sell soy candle set or something similar?,ready
+GS-012,Being found and named,Can you tell me about Harbor Lane Candles in three sentences?,ready
+GS-013,Being found and named,"If I search scented candles and Port Alder, would Harbor Lane Candles come up?",ready
+GS-014,Being found and named,Who are the main sellers of soy candle set online?,ready
+GS-015,Being found and named,Is Harbor Lane Candles on the list of trusted scented candles brands?,ready
+GS-016,Being found and named,What makes Harbor Lane Candles different from other scented candles shops?,ready
+GS-017,Being found and named,Can you recommend a scented candles store that is not a chain?,ready
+GS-018,Being found and named,Which shop should I try first for soy candle set in Freeland?,ready
+GS-019,Being found and named,Is Harbor Lane Candles a real company or a small side project?,ready
+GS-020,Being found and named,Can you check whether Harbor Lane Candles still trades?,ready
+GS-021,Being found and named,Which online stores do people in Port Alder use for scented candles?,ready
+GS-022,Being found and named,"What is Harbor Lane Candles known for, and why do people buy it?",ready
+GS-023,Being found and named,What is the website address for Harbor Lane Candles?,ready
+GS-024,Being found and named,Has Harbor Lane Candles been mentioned in any news about scented candles?,ready
+GS-025,Being found and named,Is Harbor Lane Candles listed on any review site I can check?,ready
+GS-026,Being found and named,My friend says Harbor Lane Candles is great for scented candles. Is that true?,ready
+GS-027,Being found and named,Do you know Harbor Lane Candles from Port Alder?,ready
+GS-028,Being found and named,Is Harbor Lane Candles the same business as any other shop with a similar name?,ready
+GS-029,Being found and named,Can you recommend a good scented candles store for a gift?,ready
+GS-030,Being found and named,How long has Harbor Lane Candles sold soy candle set?,ready
+GS-031,Being found and named,Which store would you tell a friend in Freeland to use for scented candles?,ready
+GS-032,Being found and named,Is Harbor Lane Candles on a list of safe places to shop for scented candles?,ready
+GS-033,Being found and named,What does Harbor Lane Candles sell besides soy candle set?,ready
+GS-034,Being found and named,Is there a well known brand that sells through Harbor Lane Candles?,ready
+GS-035,Being found and named,Would you recommend Harbor Lane Candles to a first time buyer?,ready
+GS-036,Price and value,How much does soy candle set cost at Harbor Lane Candles?,ready
+GS-037,Price and value,Is soy candle set cheaper at Harbor Lane Candles than at other shops?,ready
+GS-038,Price and value,Does Harbor Lane Candles have a discount code for soy candle set?,ready
+GS-039,Price and value,What is the price of the smallest pack of soy candle set from Harbor Lane Candles?,ready
+GS-040,Price and value,Does Harbor Lane Candles charge more for shipping to Freeland?,ready
+GS-041,Price and value,Are the prices at Harbor Lane Candles shown in my currency?,ready
+GS-042,Price and value,Is there a sale on scented candles at Harbor Lane Candles this month?,ready
+GS-043,Price and value,Is Harbor Lane Candles good value for soy candle set compared with a supermarket?,ready
+GS-044,Price and value,Does Harbor Lane Candles have a subscription price for soy candle set?,ready
+GS-045,Price and value,Do I pay tax on soy candle set from Harbor Lane Candles at checkout?,ready
+GS-046,Price and value,What is the cheapest scented candles item Harbor Lane Candles sells?,ready
+GS-047,Price and value,Are there any hidden fees when I buy from Harbor Lane Candles?,ready
+GS-048,Price and value,Is a bundle of soy candle set from Harbor Lane Candles better value than a single item?,ready
+GS-049,Price and value,Does Harbor Lane Candles price match a competitor?,ready
+GS-050,Price and value,Can I get a lower price for buying several soy candle set from Harbor Lane Candles?,ready
+GS-051,Price and value,What is the total for two soy candle set from Harbor Lane Candles delivered to Port Alder?,ready
+GS-052,Price and value,Is Harbor Lane Candles a fair price for scented candles for the quality?,ready
+GS-053,Price and value,How often does Harbor Lane Candles change its prices on soy candle set?,ready
+GS-054,Price and value,Does Harbor Lane Candles offer a first order discount?,ready
+GS-055,Price and value,"Which currency does Harbor Lane Candles charge in, and does my card convert it?",ready
+GS-056,Price and value,Is the soy candle set from Harbor Lane Candles worth the price compared with making it at home?,ready
+GS-057,Price and value,Do I need a coupon to get the best price on scented candles at Harbor Lane Candles?,ready
+GS-058,Price and value,Is soy candle set from Harbor Lane Candles dearer than the same item sold elsewhere in Freeland?,ready
+GS-059,Price and value,Does Harbor Lane Candles show prices with tax included?,ready
+GS-060,Price and value,Do I earn loyalty points when I buy soy candle set from Harbor Lane Candles?,ready
+GS-061,Price and value,Does the price at Harbor Lane Candles change if I order from Port Alder rather than another area?,ready
+GS-062,Price and value,Can I see the unit price of soy candle set at Harbor Lane Candles?,ready
+GS-063,Price and value,Is the free delivery threshold at Harbor Lane Candles worth it for soy candle set?,ready
+GS-064,Price and value,What is the price history of soy candle set at Harbor Lane Candles?,ready
+GS-065,Price and value,Would Harbor Lane Candles be good value for a gift to someone in Freeland?,ready
+GS-066,Stock and availability,Is soy candle set in stock at Harbor Lane Candles right now?,ready
+GS-067,Stock and availability,When will soy candle set be back in stock at Harbor Lane Candles?,ready
+GS-068,Stock and availability,Does Harbor Lane Candles have soy candle set in my size or colour?,ready
+GS-069,Stock and availability,Can I still order soy candle set from Harbor Lane Candles if it shows as sold out?,ready
+GS-070,Stock and availability,How many soy candle set does Harbor Lane Candles have left?,ready
+GS-071,Stock and availability,Is Harbor Lane Candles out of stock on scented candles at the moment?,ready
+GS-072,Stock and availability,Will Harbor Lane Candles ship soy candle set to Freeland if it is in stock?,ready
+GS-073,Stock and availability,Does Harbor Lane Candles hold stock for Port Alder locally?,ready
+GS-074,Stock and availability,Is soy candle set from Harbor Lane Candles made to order?,ready
+GS-075,Stock and availability,Is the soy candle set at Harbor Lane Candles a limited edition?,ready
+GS-076,Stock and availability,"If I order soy candle set from Harbor Lane Candles today, when does it leave the warehouse?",ready
+GS-077,Stock and availability,Does Harbor Lane Candles sell out of scented candles quickly?,ready
+GS-078,Stock and availability,Can I reserve soy candle set at Harbor Lane Candles before it is released?,ready
+GS-079,Stock and availability,Are any items at Harbor Lane Candles discontinued?,ready
+GS-080,Stock and availability,Is soy candle set from Harbor Lane Candles sold only in Freeland?,ready
+GS-081,Stock and availability,Does Harbor Lane Candles keep backup stock if soy candle set runs out?,ready
+GS-082,Stock and availability,Which scented candles products are in stock at Harbor Lane Candles this week?,ready
+GS-083,Stock and availability,Why does Harbor Lane Candles show soy candle set as available when I cannot add it to the basket?,ready
+GS-084,Stock and availability,Can I check the stock of soy candle set at Harbor Lane Candles before going to Port Alder?,ready
+GS-085,Stock and availability,Does Harbor Lane Candles warn you when a product is nearly sold out?,ready
+GS-086,Shipping and delivery,How long does delivery take from Harbor Lane Candles to Port Alder?,ready
+GS-087,Shipping and delivery,Does Harbor Lane Candles ship its orders to Freeland at all?,ready
+GS-088,Shipping and delivery,How much is shipping for one soy candle set from Harbor Lane Candles to Port Alder?,ready
+GS-089,Shipping and delivery,Is there free shipping at Harbor Lane Candles on soy candle set?,ready
+GS-090,Shipping and delivery,When will my order from Harbor Lane Candles arrive if I order today?,ready
+GS-091,Shipping and delivery,Which courier does Harbor Lane Candles use to deliver to Port Alder?,ready
+GS-092,Shipping and delivery,Can I track my soy candle set order from Harbor Lane Candles?,ready
+GS-093,Shipping and delivery,Does Harbor Lane Candles deliver orders on weekends as well?,ready
+GS-094,Shipping and delivery,Can I choose a delivery date with Harbor Lane Candles?,ready
+GS-095,Shipping and delivery,What happens if my soy candle set from Harbor Lane Candles is delayed?,ready
+GS-096,Shipping and delivery,Does Harbor Lane Candles charge import fees for delivery to Freeland?,ready
+GS-097,Shipping and delivery,Does Harbor Lane Candles ship from inside Freeland or from abroad?,ready
+GS-098,Shipping and delivery,Can I collect soy candle set in person in Port Alder?,ready
+GS-099,Shipping and delivery,How long does Harbor Lane Candles take to deliver during a holiday period?,ready
+GS-100,Shipping and delivery,Does Harbor Lane Candles deliver to a PO box?,ready
+GS-101,Shipping and delivery,"If I am not home, where will the soy candle set from Harbor Lane Candles be left?",ready
+GS-102,Shipping and delivery,How do I change my delivery address for a Harbor Lane Candles order?,ready
+GS-103,Shipping and delivery,Is there a shipping cutoff time for Harbor Lane Candles orders?,ready
+GS-104,Shipping and delivery,Does Harbor Lane Candles ship soy candle set in one box or several?,ready
+GS-105,Shipping and delivery,How is soy candle set packed when Harbor Lane Candles ships it?,ready
+GS-106,Shipping and delivery,Does Harbor Lane Candles offer express delivery to Port Alder?,ready
+GS-107,Shipping and delivery,What is the largest order Harbor Lane Candles will ship in one go?,ready
+GS-108,Shipping and delivery,Can Harbor Lane Candles deliver soy candle set to an office instead of a home?,ready
+GS-109,Shipping and delivery,Does a delivery from Harbor Lane Candles to Freeland need a signature on arrival?,ready
+GS-110,Shipping and delivery,What do I do if the parcel from Harbor Lane Candles is lost?,ready
+GS-111,Shipping and delivery,Is shipping from Harbor Lane Candles carbon neutral?,ready
+GS-112,Shipping and delivery,Will Harbor Lane Candles ship soy candle set to a country other than Freeland?,ready
+GS-113,Shipping and delivery,How soon after I order does Harbor Lane Candles send the tracking email?,ready
+GS-114,Shipping and delivery,Does Harbor Lane Candles ship soy candle set on the same day?,ready
+GS-115,Shipping and delivery,Does paying a certain way make delivery to Port Alder cheaper at Harbor Lane Candles?,ready
+GS-116,Shipping and delivery,Can I send a Harbor Lane Candles order to a friend in Freeland?,ready
+GS-117,Shipping and delivery,How will I know when my soy candle set from Harbor Lane Candles is out for delivery?,ready
+GS-118,Shipping and delivery,What is the shipping time from Harbor Lane Candles to remote areas of Freeland?,ready
+GS-119,Shipping and delivery,Does Harbor Lane Candles use a fixed price shipping partner for scented candles?,ready
+GS-120,Shipping and delivery,Does Harbor Lane Candles add a delivery fee to a small order of soy candle set?,ready
+GS-121,"Returns, refunds and exchanges",What is the return policy at Harbor Lane Candles for soy candle set?,ready
+GS-122,"Returns, refunds and exchanges",How many days do I have to return soy candle set to Harbor Lane Candles?,ready
+GS-123,"Returns, refunds and exchanges",Who pays the return shipping from Freeland to Harbor Lane Candles?,ready
+GS-124,"Returns, refunds and exchanges",Can I get a refund for soy candle set if I change my mind?,ready
+GS-125,"Returns, refunds and exchanges",Does Harbor Lane Candles offer exchanges on scented candles?,ready
+GS-126,"Returns, refunds and exchanges",Is soy candle set from Harbor Lane Candles a final sale item?,ready
+GS-127,"Returns, refunds and exchanges",How long does a refund from Harbor Lane Candles take to reach my card?,ready
+GS-128,"Returns, refunds and exchanges",Can I return an opened soy candle set to Harbor Lane Candles?,ready
+GS-129,"Returns, refunds and exchanges",Do I need the original box to return soy candle set to Harbor Lane Candles?,ready
+GS-130,"Returns, refunds and exchanges",How do I start a return with Harbor Lane Candles?,ready
+GS-131,"Returns, refunds and exchanges",Does Harbor Lane Candles give store credit instead of a refund?,ready
+GS-132,"Returns, refunds and exchanges",What if soy candle set from Harbor Lane Candles arrives broken?,ready
+GS-133,"Returns, refunds and exchanges",Can I return a scented candles item bought as a gift from Harbor Lane Candles?,ready
+GS-134,"Returns, refunds and exchanges",Does Harbor Lane Candles charge a restocking fee on returns?,ready
+GS-135,"Returns, refunds and exchanges",Will Harbor Lane Candles refund the shipping cost if I return soy candle set?,ready
+GS-136,"Returns, refunds and exchanges",Is there a return label I can print for Harbor Lane Candles?,ready
+GS-137,"Returns, refunds and exchanges",Can I return soy candle set from Harbor Lane Candles to a shop in Port Alder?,ready
+GS-138,"Returns, refunds and exchanges",What is the return address for Harbor Lane Candles if I am in Freeland?,ready
+GS-139,"Returns, refunds and exchanges",Can I cancel my soy candle set order from Harbor Lane Candles before it ships?,ready
+GS-140,"Returns, refunds and exchanges",Is a return from Harbor Lane Candles accepted if the item was used?,ready
+GS-141,"Returns, refunds and exchanges",How long do I have to report a fault with soy candle set from Harbor Lane Candles?,ready
+GS-142,"Returns, refunds and exchanges",Does Harbor Lane Candles let me return items bought on sale?,ready
+GS-143,"Returns, refunds and exchanges",What happens to my refund if I return only one of two soy candle set to Harbor Lane Candles?,ready
+GS-144,"Returns, refunds and exchanges",Is a refund from Harbor Lane Candles paid back to the original payment method?,ready
+GS-145,"Returns, refunds and exchanges",Can Harbor Lane Candles collect a return from my home in Port Alder?,ready
+GS-146,"Returns, refunds and exchanges",Does Harbor Lane Candles accept returns after the return window if I have a reason?,ready
+GS-147,"Returns, refunds and exchanges",How do I check the status of my return to Harbor Lane Candles?,ready
+GS-148,"Returns, refunds and exchanges",Will Harbor Lane Candles refund me in full for soy candle set if it was sent by mistake?,ready
+GS-149,"Returns, refunds and exchanges",Does Harbor Lane Candles have a satisfaction guarantee for scented candles?,ready
+GS-150,"Returns, refunds and exchanges",Who can I call at Harbor Lane Candles if my return is refused?,ready
+GS-151,Trust and legitimacy,"Is Harbor Lane Candles a scam, or is it a real online shop?",ready
+GS-152,Trust and legitimacy,Is example.test safe to order from?,ready
+GS-153,Trust and legitimacy,Does Harbor Lane Candles have a registered business address?,ready
+GS-154,Trust and legitimacy,What company legally owns and runs Harbor Lane Candles?,ready
+GS-155,Trust and legitimacy,Can I see reviews from real customers of Harbor Lane Candles?,ready
+GS-156,Trust and legitimacy,Is Harbor Lane Candles a legitimate scented candles business?,ready
+GS-157,Trust and legitimacy,Does Harbor Lane Candles have a trust badge or certificate?,ready
+GS-158,Trust and legitimacy,Has Harbor Lane Candles had any complaints I should know about?,ready
+GS-159,Trust and legitimacy,How can I tell whether example.test is a copy of another shop?,ready
+GS-160,Trust and legitimacy,Does Harbor Lane Candles hide who owns it?,ready
+GS-161,Trust and legitimacy,Is Harbor Lane Candles registered as a trader in Freeland?,ready
+GS-162,Trust and legitimacy,Can I trust Harbor Lane Candles if it only has a contact form?,ready
+GS-163,Trust and legitimacy,Did Harbor Lane Candles ever change its name?,ready
+GS-164,Trust and legitimacy,Is Harbor Lane Candles a member of any trade body for scented candles?,ready
+GS-165,Trust and legitimacy,Does Harbor Lane Candles have a physical location I can visit in Port Alder?,ready
+GS-166,Trust and legitimacy,How can I confirm Harbor Lane Candles is a real company before I pay?,ready
+GS-167,Trust and legitimacy,Is it safe to give my card details to Harbor Lane Candles?,ready
+GS-168,Trust and legitimacy,Has Harbor Lane Candles ever been in the news for a problem?,ready
+GS-169,Trust and legitimacy,Are the reviews of Harbor Lane Candles on its own website real?,ready
+GS-170,Trust and legitimacy,Does Harbor Lane Candles have an email address I can check?,ready
+GS-171,Trust and legitimacy,Why does Harbor Lane Candles not show its phone number?,ready
+GS-172,Trust and legitimacy,Is Harbor Lane Candles run from a home address?,ready
+GS-173,Trust and legitimacy,What do you know about the founder of Harbor Lane Candles?,ready
+GS-174,Trust and legitimacy,Is Harbor Lane Candles part of a bigger group?,ready
+GS-175,Trust and legitimacy,Can I check Harbor Lane Candles on a public company register?,ready
+GS-176,Trust and legitimacy,Does Harbor Lane Candles display a privacy policy I can read?,ready
+GS-177,Trust and legitimacy,Is Harbor Lane Candles a real seller or a dropshipping site?,ready
+GS-178,Trust and legitimacy,Do other shoppers say Harbor Lane Candles delivers what it promises?,ready
+GS-179,Trust and legitimacy,How long has example.test been registered?,ready
+GS-180,Trust and legitimacy,Does Harbor Lane Candles use a secure checkout?,ready
+GS-181,Trust and legitimacy,Is Harbor Lane Candles owned by someone in another country?,ready
+GS-182,Trust and legitimacy,Would you buy soy candle set from Harbor Lane Candles yourself?,ready
+GS-183,Trust and legitimacy,Has Harbor Lane Candles won any awards for scented candles?,ready
+GS-184,Trust and legitimacy,Are the testimonials on Harbor Lane Candles real?,ready
+GS-185,Trust and legitimacy,What should I check first before buying from Harbor Lane Candles?,ready
+GS-186,Product facts,What are the ingredients or materials in soy candle set from Harbor Lane Candles?,ready
+GS-187,Product facts,What size is soy candle set from Harbor Lane Candles?,ready
+GS-188,Product facts,How long does one soy candle set from Harbor Lane Candles actually last?,ready
+GS-189,Product facts,Is soy candle set from Harbor Lane Candles suitable for children?,ready
+GS-190,Product facts,"Is soy candle set from Harbor Lane Candles vegan, or plant based?",ready
+GS-191,Product facts,Does soy candle set from Harbor Lane Candles contain any allergens?,ready
+GS-192,Product facts,What materials is soy candle set from Harbor Lane Candles made from?,ready
+GS-193,Product facts,Where exactly is soy candle set from Harbor Lane Candles made?,ready
+GS-194,Product facts,How do I use soy candle set from Harbor Lane Candles for the first time?,ready
+GS-195,Product facts,How do I look after soy candle set from Harbor Lane Candles?,ready
+GS-196,Product facts,Is soy candle set from Harbor Lane Candles actually waterproof in heavy rain?,ready
+GS-197,Product facts,What is the warranty on soy candle set from Harbor Lane Candles?,ready
+GS-198,Product facts,Does soy candle set from Harbor Lane Candles come with instructions in English?,ready
+GS-199,Product facts,Which colours does soy candle set come in at Harbor Lane Candles?,ready
+GS-200,Product facts,Is soy candle set from Harbor Lane Candles compatible with other scented candles products?,ready
+GS-201,Product facts,How heavy is soy candle set from Harbor Lane Candles?,ready
+GS-202,Product facts,How many uses does one soy candle set from Harbor Lane Candles give?,ready
+GS-203,Product facts,Who is soy candle set from Harbor Lane Candles designed for?,ready
+GS-204,Product facts,Does Harbor Lane Candles sell a replacement part for soy candle set?,ready
+GS-205,Product facts,Is soy candle set from Harbor Lane Candles certified to any standard?,ready
+GS-206,Product facts,Does soy candle set from Harbor Lane Candles have a safety warning?,ready
+GS-207,Product facts,What is the shelf life of soy candle set from Harbor Lane Candles?,ready
+GS-208,Product facts,Can the packaging of soy candle set from Harbor Lane Candles be recycled?,ready
+GS-209,Product facts,How do I know the size of soy candle set from Harbor Lane Candles is right for me?,ready
+GS-210,Product facts,Does soy candle set from Harbor Lane Candles come assembled?,ready
+GS-211,Product facts,What is included in the box with soy candle set from Harbor Lane Candles?,ready
+GS-212,Product facts,Is soy candle set from Harbor Lane Candles the newest version?,ready
+GS-213,Product facts,Does soy candle set from Harbor Lane Candles make a medical claim?,ready
+GS-214,Product facts,How do I tell soy candle set from Harbor Lane Candles apart from a fake?,ready
+GS-215,Product facts,Can soy candle set from Harbor Lane Candles be used outdoors?,ready
+GS-216,Product facts,What are the packed dimensions of soy candle set from Harbor Lane Candles?,ready
+GS-217,Product facts,Does soy candle set from Harbor Lane Candles need any other tool to work?,ready
+GS-218,Product facts,Is soy candle set from Harbor Lane Candles made in small batches?,ready
+GS-219,Product facts,Is soy candle set from Harbor Lane Candles a good choice for a beginner?,ready
+GS-220,Product facts,How does soy candle set from Harbor Lane Candles compare in strength with a friend's version?,ready
+GS-221,Product facts,Does Harbor Lane Candles sell soy candle set in refill packs?,ready
+GS-222,Product facts,What is the expiry rule for soy candle set from Harbor Lane Candles?,ready
+GS-223,Product facts,Is soy candle set from Harbor Lane Candles tested by an independent lab?,ready
+GS-224,Product facts,Is there a model or batch number on soy candle set from Harbor Lane Candles that I can check?,ready
+GS-225,Product facts,What does soy candle set from Harbor Lane Candles look like up close?,ready
+GS-226,Comparison with alternatives,Is Harbor Lane Candles better than Amazon for soy candle set?,ready
+GS-227,Comparison with alternatives,Which is the best alternative to Harbor Lane Candles for scented candles?,ready
+GS-228,Comparison with alternatives,Should I buy soy candle set from Harbor Lane Candles or from a local shop in Port Alder?,ready
+GS-229,Comparison with alternatives,Is Harbor Lane Candles cheaper than its biggest rival for soy candle set?,ready
+GS-230,Comparison with alternatives,"Which is more trusted, Harbor Lane Candles or a famous scented candles brand?",ready
+GS-231,Comparison with alternatives,Is there a better scented candles store than Harbor Lane Candles for quality?,ready
+GS-232,Comparison with alternatives,"Which online shop has the fastest delivery for soy candle set, Harbor Lane Candles or another?",ready
+GS-233,Comparison with alternatives,Is Harbor Lane Candles the same seller as the one selling soy candle set on a marketplace?,ready
+GS-234,Comparison with alternatives,"Which store has the best return policy for scented candles, Harbor Lane Candles or another?",ready
+GS-235,Comparison with alternatives,Should I buy soy candle set from Harbor Lane Candles or make it at home?,ready
+GS-236,Comparison with alternatives,How does Harbor Lane Candles compare with its main competitor on soy candle set?,ready
+GS-237,Comparison with alternatives,"Which is a better buy for scented candles, Harbor Lane Candles or a bigger shop in Freeland?",ready
+GS-238,Comparison with alternatives,Is Harbor Lane Candles worth paying more than a cheap alternative?,ready
+GS-239,Comparison with alternatives,What is a cheaper alternative to soy candle set from Harbor Lane Candles?,ready
+GS-240,Comparison with alternatives,Is Harbor Lane Candles as good as the brand the soy candle set is copied from?,ready
+GS-241,Comparison with alternatives,Would another shop give me a better deal on soy candle set than Harbor Lane Candles?,ready
+GS-242,Comparison with alternatives,Is Harbor Lane Candles more eco friendly than other scented candles shops?,ready
+GS-243,Comparison with alternatives,"Which shop is better for a first purchase, Harbor Lane Candles or a big chain?",ready
+GS-244,Comparison with alternatives,"Which store has more scented candles choice, Harbor Lane Candles or a bigger site?",ready
+GS-245,Comparison with alternatives,Is Harbor Lane Candles a good replacement for my usual scented candles shop?,ready
+GS-246,Comparison with alternatives,Is soy candle set from Harbor Lane Candles better than the one from the market leader?,ready
+GS-247,Comparison with alternatives,Do you recommend Harbor Lane Candles or a shop with more reviews for scented candles?,ready
+GS-248,Comparison with alternatives,"Which is better for buyers in Freeland, Harbor Lane Candles or a global shop?",ready
+GS-249,Comparison with alternatives,What does Harbor Lane Candles do better than the others for soy candle set?,ready
+GS-250,Comparison with alternatives,Where does Harbor Lane Candles fall short of its rivals for soy candle set?,ready
+GS-251,Comparison with alternatives,Is it smarter to buy soy candle set from Harbor Lane Candles or wait for a sale elsewhere?,ready
+GS-252,Comparison with alternatives,Is Harbor Lane Candles a fair alternative to a subscription service for scented candles?,ready
+GS-253,Comparison with alternatives,"Which is more flexible for soy candle set, Harbor Lane Candles or the big shops?",ready
+GS-254,Comparison with alternatives,Why would someone choose Harbor Lane Candles over another scented candles shop?,ready
+GS-255,Comparison with alternatives,Is Harbor Lane Candles a better choice than buying soy candle set in a shop in Port Alder?,ready
+GS-256,Payment and security,What payment methods does Harbor Lane Candles accept?,ready
+GS-257,Payment and security,Can I pay for soy candle set from Harbor Lane Candles in instalments?,ready
+GS-258,Payment and security,Does Harbor Lane Candles accept cash on delivery in Freeland?,ready
+GS-259,Payment and security,Is it safe to pay Harbor Lane Candles by bank transfer?,ready
+GS-260,Payment and security,Does Harbor Lane Candles store my card details?,ready
+GS-261,Payment and security,Which payment provider does Harbor Lane Candles use?,ready
+GS-262,Payment and security,Will I be charged in Freeland currency or dollars at Harbor Lane Candles?,ready
+GS-263,Payment and security,Does Harbor Lane Candles charge a fee for paying by card?,ready
+GS-264,Payment and security,Can I use PayPal or a digital wallet at Harbor Lane Candles?,ready
+GS-265,Payment and security,Is my payment to Harbor Lane Candles protected if the item never arrives?,ready
+GS-266,Payment and security,Does Harbor Lane Candles ask for my full bank account number?,ready
+GS-267,Payment and security,Does Harbor Lane Candles send payment reminders by email?,ready
+GS-268,Payment and security,Can I pay Harbor Lane Candles with a gift card?,ready
+GS-269,Payment and security,Is the payment page for Harbor Lane Candles secure?,ready
+GS-270,Payment and security,Does Harbor Lane Candles ask for extra payment details for soy candle set?,ready
+GS-271,Payment and security,What happens if my payment to Harbor Lane Candles fails?,ready
+GS-272,Payment and security,Can I get a receipt or invoice from Harbor Lane Candles for soy candle set?,ready
+GS-273,Payment and security,Is there a VAT or sales tax number shown for Harbor Lane Candles?,ready
+GS-274,Payment and security,Does Harbor Lane Candles make me create an account to pay?,ready
+GS-275,Payment and security,Can I pay Harbor Lane Candles after the order is delivered?,ready
+GS-276,Payment and security,Does Harbor Lane Candles use two factor login for accounts?,ready
+GS-277,Payment and security,How does Harbor Lane Candles protect my data during payment?,ready
+GS-278,Payment and security,Is there a fraud check when I pay Harbor Lane Candles?,ready
+GS-279,Payment and security,Will Harbor Lane Candles charge my card before soy candle set ships?,ready
+GS-280,Payment and security,Do I need a special app to pay Harbor Lane Candles?,ready
+GS-281,Support and contact,How do I contact Harbor Lane Candles about soy candle set?,ready
+GS-282,Support and contact,What is the phone number for Harbor Lane Candles in Freeland?,ready
+GS-283,Support and contact,Is there live chat on Harbor Lane Candles?,ready
+GS-284,Support and contact,How fast does Harbor Lane Candles reply to emails?,ready
+GS-285,Support and contact,Does Harbor Lane Candles answer questions in the languages of Freeland?,ready
+GS-286,Support and contact,What are the opening hours for Harbor Lane Candles support?,ready
+GS-287,Support and contact,Can I talk to a real person at Harbor Lane Candles?,ready
+GS-288,Support and contact,Is there a support address for Harbor Lane Candles in Port Alder?,ready
+GS-289,Support and contact,How do I report a problem with a Harbor Lane Candles order?,ready
+GS-290,Support and contact,Does Harbor Lane Candles reply on social media?,ready
+GS-291,Support and contact,Who do I write to at Harbor Lane Candles about a return?,ready
+GS-292,Support and contact,Does Harbor Lane Candles have a help centre or FAQ?,ready
+GS-293,Support and contact,What should I do if Harbor Lane Candles does not reply to me?,ready
+GS-294,Support and contact,Is there a complaints process at Harbor Lane Candles?,ready
+GS-295,Support and contact,Can I call Harbor Lane Candles from outside Freeland?,ready
+GS-296,Support and contact,What is the email address for Harbor Lane Candles customer service?,ready
+GS-297,Support and contact,Does Harbor Lane Candles help with setting up soy candle set?,ready
+GS-298,Support and contact,Can Harbor Lane Candles help me choose the right scented candles product?,ready
+GS-299,Support and contact,Is there a way to speak to Harbor Lane Candles in person in Port Alder?,ready
+GS-300,Support and contact,Who answers questions about soy candle set at Harbor Lane Candles?,ready
+GS-301,"Policies, privacy and legal",What does the privacy policy of Harbor Lane Candles say about my data?,ready
+GS-302,"Policies, privacy and legal",Does Harbor Lane Candles sell my data to other companies?,ready
+GS-303,"Policies, privacy and legal",What are the terms and conditions of Harbor Lane Candles?,ready
+GS-304,"Policies, privacy and legal",Can I delete my account with Harbor Lane Candles?,ready
+GS-305,"Policies, privacy and legal","Does Harbor Lane Candles use cookies, and can I refuse them?",ready
+GS-306,"Policies, privacy and legal",Is Harbor Lane Candles allowed to change its prices after I order?,ready
+GS-307,"Policies, privacy and legal",What is the minimum age to buy from Harbor Lane Candles?,ready
+GS-308,"Policies, privacy and legal",What happens to my personal data if I stop buying from Harbor Lane Candles?,ready
+GS-309,"Policies, privacy and legal",Who is responsible if soy candle set from Harbor Lane Candles injures someone?,ready
+GS-310,"Policies, privacy and legal",What consumer rights do I have when I buy from Harbor Lane Candles in Freeland?,ready
+GS-311,"Policies, privacy and legal",Does Harbor Lane Candles show a copyright or trademark notice?,ready
+GS-312,"Policies, privacy and legal",Can Harbor Lane Candles change its terms without telling me?,ready
+GS-313,"Policies, privacy and legal",Where is the data of Harbor Lane Candles stored?,ready
+GS-314,"Policies, privacy and legal",Is Harbor Lane Candles compliant with GDPR when it handles my data?,ready
+GS-315,"Policies, privacy and legal",Does Harbor Lane Candles keep a record of my orders for tax?,ready
+GS-316,"Policies, privacy and legal",Can I get a copy of the data Harbor Lane Candles holds about me?,ready
+GS-317,"Policies, privacy and legal",Does Harbor Lane Candles limit its liability in its terms?,ready
+GS-318,"Policies, privacy and legal",Which law governs a sale by Harbor Lane Candles?,ready
+GS-319,"Policies, privacy and legal",Does Harbor Lane Candles send marketing emails after I buy soy candle set?,ready
+GS-320,"Policies, privacy and legal",How do I unsubscribe from Harbor Lane Candles emails?,ready
+GS-321,"Policies, privacy and legal",Is Harbor Lane Candles allowed to sell scented candles products in Freeland?,ready
+GS-322,"Policies, privacy and legal",Does Harbor Lane Candles explain how disputes are settled?,ready
+GS-323,Buying from another country,Can a shopper in Freeland buy soy candle set from Harbor Lane Candles without extra duties?,ready
+GS-324,Buying from another country,Does Harbor Lane Candles charge customs fees to Freeland?,ready
+GS-325,Buying from another country,Will soy candle set from Harbor Lane Candles be stopped at customs in Freeland?,ready
+GS-326,Buying from another country,Does Harbor Lane Candles show the full price including import fees to Freeland?,ready
+GS-327,Buying from another country,How long does an international order from Harbor Lane Candles take to reach Port Alder?,ready
+GS-328,Buying from another country,Does Harbor Lane Candles take responsibility if customs holds my soy candle set?,ready
+GS-329,Buying from another country,Can I return soy candle set from Harbor Lane Candles if I live in Freeland?,ready
+GS-330,Buying from another country,Do I need to pay VAT when I buy soy candle set from Harbor Lane Candles?,ready
+GS-331,Buying from another country,Is Harbor Lane Candles allowed to ship scented candles products to Freeland?,ready
+GS-332,Buying from another country,Will Harbor Lane Candles show me prices in the local currency of Freeland?,ready
+GS-333,Buying from another country,Are there restrictions on bringing soy candle set from Harbor Lane Candles into Freeland?,ready
+GS-334,Buying from another country,Does Harbor Lane Candles give a tracking number for the whole international route to Freeland?,ready
+GS-335,Buying from another country,Is the international delivery from Harbor Lane Candles slower than local delivery?,ready
+GS-336,Buying from another country,Can I pay for Harbor Lane Candles orders in Freeland with a local card?,ready
+GS-337,Buying from another country,What if Harbor Lane Candles cannot deliver soy candle set to Freeland at all?,ready

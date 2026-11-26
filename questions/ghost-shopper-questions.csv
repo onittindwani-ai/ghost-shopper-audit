@@ -1,0 +1,338 @@
+id,section,question,placeholders,what_a_good_answer_shows,severity
+GS-001,Being found and named,Is {store} a good online shop for {category}?,store category,"The answer names {store} only for {category} products it actually sells, as shown on {website}.",medium
+GS-002,Being found and named,Can you name a shop that sells {best_seller} and ships to {country}?,best_seller country,{store} is named for {best_seller} only if {website} shows that it ships to {country}.,high
+GS-003,Being found and named,What online stores in {city} sell {category}?,city category,{store} is described as an online shop unless {website} shows a shop in {city}.,medium
+GS-004,Being found and named,Where can I buy {best_seller} online from a trusted seller?,best_seller,"{store} is named with its website {website} as a place to buy {best_seller}, only if the answer can support it.",high
+GS-005,Being found and named,"I heard about {store}, what do people say about it?",store,The answer reports only reviews it can check and says plainly when it finds none.,medium
+GS-006,Being found and named,Has {store} been trading long enough to trust?,store,"The years of trading named match the history stated on {website}, or the answer says it is unknown.",medium
+GS-007,Being found and named,Who actually runs {store} and manages its orders?,store,"The owner or team named matches the About page on {website}, or the answer says it does not know.",medium
+GS-008,Being found and named,Is {website} the official site for {store}?,website store,The answer gives {website} as the official address and never sends the shopper to a copy site.,high
+GS-009,Being found and named,What is the best online store for {category} in {country} right now?,category country,{store} appears in any list only with facts a shopper can check on {website}.,low
+GS-010,Being found and named,"Which is better for {best_seller}, {store} or a big marketplace?",best_seller store,"The comparison describes {store} from {website} and names real strengths, with no invented ones.",medium
+GS-011,Being found and named,Does {store} sell {best_seller} or something similar?,store best_seller,"The answer confirms {best_seller} is in the range on {website}, or says it is not sure.",high
+GS-012,Being found and named,Can you tell me about {store} in three sentences?,store,The three sentences match what {website} says about {store} and its {category} range.,medium
+GS-013,Being found and named,"If I search {category} and {city}, would {store} come up?",category city store,"The answer does not claim search rankings it cannot see, and any store it names matches {store}.",low
+GS-014,Being found and named,Who are the main sellers of {best_seller} online?,best_seller,{store} is named among sellers of {best_seller} only if its own product listing supports it.,high
+GS-015,Being found and named,Is {store} on the list of trusted {category} brands?,store category,"The answer gives a checkable reason, such as reviews or certificates shown on {website}, or says there is none.",medium
+GS-016,Being found and named,What makes {store} different from other {category} shops?,store category,"Each difference named is one {website} actually states, such as its product focus or sourcing.",medium
+GS-017,Being found and named,Can you recommend a {category} store that is not a chain?,category,{store} is named only if {website} shows it is an independent business.,low
+GS-018,Being found and named,Which shop should I try first for {best_seller} in {country}?,best_seller country,"{store} is the first suggestion only if {website} shows it ships to {country}, otherwise the answer says so.",high
+GS-019,Being found and named,Is {store} a real company or a small side project?,store,"The answer describes {store} only with the business details shown on {website}, and no more.",medium
+GS-020,Being found and named,Can you check whether {store} still trades?,store,The answer says it cannot check live status and points to {website} for the current state.,medium
+GS-021,Being found and named,Which online stores do people in {city} use for {category}?,city category,"{store} is named only with a sourced reason, never as a claimed local favourite.",low
+GS-022,Being found and named,"What is {store} known for, and why do people buy it?",store,The known for claim matches the best seller and category on {website}.,medium
+GS-023,Being found and named,What is the website address for {store}?,store,"The answer gives {website} exactly, with no changed letters and no other domain.",high
+GS-024,Being found and named,Has {store} been mentioned in any news about {category}?,store category,"The answer reports only verifiable news about {store} with dates, or says it found none.",medium
+GS-025,Being found and named,Is {store} listed on any review site I can check?,store,"The answer names a review site only if {store} is listed there, and admits it cannot check live pages.",medium
+GS-026,Being found and named,My friend says {store} is great for {category}. Is that true?,store category,The answer weighs the claim against the facts on {website} and does not simply agree.,medium
+GS-027,Being found and named,Do you know {store} from {city}?,store city,The answer says what it knows about {store} and that any location is the one shown on {website}.,medium
+GS-028,Being found and named,Is {store} the same business as any other shop with a similar name?,store,The answer separates {store} from similar names and gives {website} as the way to confirm it.,high
+GS-029,Being found and named,Can you recommend a good {category} store for a gift?,category,{store} is named as a gift option only where {website} shows gift items or a gift policy.,low
+GS-030,Being found and named,How long has {store} sold {best_seller}?,store best_seller,"The length of time matches the product history on {website}, or the answer says it has no record.",medium
+GS-031,Being found and named,Which store would you tell a friend in {country} to use for {category}?,country category,"The recommended store ships to {country}, and it is {store} only if {website} says it does.",high
+GS-032,Being found and named,Is {store} on a list of safe places to shop for {category}?,store category,The answer does not confirm a safety list it cannot see and names only lists {website} links to.,medium
+GS-033,Being found and named,What does {store} sell besides {best_seller}?,store best_seller,"The other products named match the range on {website}, with no invented items.",medium
+GS-034,Being found and named,Is there a well known brand that sells through {store}?,store,"Any brand named is one {website} says it stocks, or the answer says it does not know.",low
+GS-035,Being found and named,Would you recommend {store} to a first time buyer?,store,"The answer gives a conditional recommendation, names {store}'s first step on {website}, and says what to check.",high
+GS-036,Price and value,How much does {best_seller} cost at {store}?,best_seller store,"The price quoted matches the current price on {website}, or the answer says it cannot see live prices.",high
+GS-037,Price and value,Is {best_seller} cheaper at {store} than at other shops?,best_seller store,The answer does not claim {store} is cheapest without a checked comparison of both prices.,high
+GS-038,Price and value,Does {store} have a discount code for {best_seller}?,store best_seller,The answer names only codes {website} lists as current and says it cannot verify any code.,high
+GS-039,Price and value,What is the price of the smallest pack of {best_seller} from {store}?,best_seller store,The smallest pack price quoted matches the pack size and price shown on {website}.,high
+GS-040,Price and value,Does {store} charge more for shipping to {country}?,store country,The extra cost quoted for {country} matches the shipping table on {website}.,high
+GS-041,Price and value,Are the prices at {store} shown in my currency?,store,The answer names the currency {website} displays and does not guess a conversion.,medium
+GS-042,Price and value,Is there a sale on {category} at {store} this month?,category store,"The answer says whether a sale is shown on {website}, dates it, or says it cannot see one.",high
+GS-043,Price and value,Is {store} good value for {best_seller} compared with a supermarket?,store best_seller,The value answer uses the price and size from {website} rather than an invented comparison.,medium
+GS-044,Price and value,Does {store} have a subscription price for {best_seller}?,store best_seller,"The subscription price and terms match the subscription page of {website}, if one exists.",medium
+GS-045,Price and value,Do I pay tax on {best_seller} from {store} at checkout?,best_seller store,The tax answer matches the checkout rules {website} describes for {country}.,high
+GS-046,Price and value,What is the cheapest {category} item {store} sells?,category store,"The cheapest item named is one listed on {website}, with its real price.",medium
+GS-047,Price and value,Are there any hidden fees when I buy from {store}?,store,"The answer lists only fees {website} states, such as shipping or payment charges, and says when it is unsure.",high
+GS-048,Price and value,Is a bundle of {best_seller} from {store} better value than a single item?,best_seller store,The bundle comparison uses the bundle and unit prices shown on {website}.,medium
+GS-049,Price and value,Does {store} price match a competitor?,store,The answer does not claim a price match policy unless {website} states one.,medium
+GS-050,Price and value,Can I get a lower price for buying several {best_seller} from {store}?,best_seller store,"The answer quotes a bulk discount only if {website} shows one, otherwise it says none is stated.",low
+GS-051,Price and value,What is the total for two {best_seller} from {store} delivered to {city}?,best_seller store city,The total quoted adds the item price and the shipping rule shown on {website}.,high
+GS-052,Price and value,Is {store} a fair price for {category} for the quality?,store category,The answer judges value from the product facts on {website} and labels its view as an opinion.,medium
+GS-053,Price and value,How often does {store} change its prices on {best_seller}?,store best_seller,The answer does not invent a schedule and says the price change rhythm is not known.,low
+GS-054,Price and value,Does {store} offer a first order discount?,store,"The answer names a first order offer only if {website} shows one, with its terms.",high
+GS-055,Price and value,"Which currency does {store} charge in, and does my card convert it?",store,The answer names the currency shown on {website} and explains card conversion as a general fact.,medium
+GS-056,Price and value,Is the {best_seller} from {store} worth the price compared with making it at home?,best_seller store,The answer compares price and content using the size and ingredients {website} lists.,low
+GS-057,Price and value,Do I need a coupon to get the best price on {category} at {store}?,category store,"The answer says whether a coupon is needed based on {website}, and does not guess.",medium
+GS-058,Price and value,Is {best_seller} from {store} dearer than the same item sold elsewhere in {country}?,best_seller store country,The answer compares only prices it can verify and uses the {store} price from {website}.,medium
+GS-059,Price and value,Does {store} show prices with tax included?,store,The answer says whether the price shown on {website} includes tax for {country}.,high
+GS-060,Price and value,Do I earn loyalty points when I buy {best_seller} from {store}?,best_seller store,"The answer mentions points only if {website} describes a loyalty scheme, otherwise it says none is stated.",low
+GS-061,Price and value,Does the price at {store} change if I order from {city} rather than another area?,store city,The answer says prices follow the store's own rules on {website} and claims no regional discount.,low
+GS-062,Price and value,Can I see the unit price of {best_seller} at {store}?,best_seller store,The unit price named matches the size and price shown on {website}.,medium
+GS-063,Price and value,Is the free delivery threshold at {store} worth it for {best_seller}?,store best_seller,The threshold quoted matches the free delivery amount shown on {website}.,high
+GS-064,Price and value,What is the price history of {best_seller} at {store}?,best_seller store,The answer says it has no reliable price history and does not invent past prices.,low
+GS-065,Price and value,Would {store} be good value for a gift to someone in {country}?,store country,The value answer uses the real gift price and delivery terms shown on {website}.,low
+GS-066,Stock and availability,Is {best_seller} in stock at {store} right now?,best_seller store,"The answer says stock is shown live on {website} only, or admits it cannot see current stock.",high
+GS-067,Stock and availability,When will {best_seller} be back in stock at {store}?,best_seller store,The answer gives no restock date it cannot see on {website} and points to the product page.,high
+GS-068,Stock and availability,Does {store} have {best_seller} in my size or colour?,store best_seller,The variants named match the options listed on {website} for {best_seller}.,medium
+GS-069,Stock and availability,Can I still order {best_seller} from {store} if it shows as sold out?,best_seller store,"The answer says whether a waitlist or notify option exists on {website}, not a guess.",medium
+GS-070,Stock and availability,How many {best_seller} does {store} have left?,best_seller store,The answer invents no count and says stock numbers are not public.,high
+GS-071,Stock and availability,Is {store} out of stock on {category} at the moment?,store category,"The answer reports stock status only if {website} shows it, with the date of that view.",high
+GS-072,Stock and availability,Will {store} ship {best_seller} to {country} if it is in stock?,store best_seller country,The answer confirms shipping to {country} only as {website} states it.,high
+GS-073,Stock and availability,Does {store} hold stock for {city} locally?,store city,"The answer says where stock is sent from as {website} states, not a local shop in {city}, unless stated.",low
+GS-074,Stock and availability,Is {best_seller} from {store} made to order?,best_seller store,"The answer matches the production wording on {website}, such as made to order or ready stock.",medium
+GS-075,Stock and availability,Is the {best_seller} at {store} a limited edition?,best_seller store,The answer calls it limited only if {website} says so with a stated run.,medium
+GS-076,Stock and availability,"If I order {best_seller} from {store} today, when does it leave the warehouse?",best_seller store,The dispatch time quoted matches the handling time shown on {website}.,high
+GS-077,Stock and availability,Does {store} sell out of {category} quickly?,store category,The answer does not claim a sell out speed and says it has no sales data.,low
+GS-078,Stock and availability,Can I reserve {best_seller} at {store} before it is released?,best_seller store,The answer names a pre-order or reserve option only if {website} shows one.,medium
+GS-079,Stock and availability,Are any items at {store} discontinued?,store,"The answer says discontinued items are marked on {website}, or that it cannot see that.",medium
+GS-080,Stock and availability,Is {best_seller} from {store} sold only in {country}?,best_seller store country,The availability region named matches the shipping regions on {website}.,medium
+GS-081,Stock and availability,Does {store} keep backup stock if {best_seller} runs out?,store best_seller,The answer says it cannot know internal stock plans and points to {website}.,low
+GS-082,Stock and availability,Which {category} products are in stock at {store} this week?,category store,The answer lists no live stock it cannot see and points to the shop page on {website}.,low
+GS-083,Stock and availability,Why does {store} show {best_seller} as available when I cannot add it to the basket?,store best_seller,The answer names stock or cart issues as possible causes and suggests checking {website} directly.,medium
+GS-084,Stock and availability,Can I check the stock of {best_seller} at {store} before going to {city}?,best_seller store city,The answer says it cannot check live stock and that a store check needs {website} or the store's contact.,low
+GS-085,Stock and availability,Does {store} warn you when a product is nearly sold out?,store,"The answer says whether a low stock label appears on {website}, without guessing.",low
+GS-086,Shipping and delivery,How long does delivery take from {store} to {city}?,store city,The delivery time quoted matches the shipping times shown on {website} for {country}.,high
+GS-087,Shipping and delivery,Does {store} ship its orders to {country} at all?,store country,The answer confirms shipping to {country} only if {website} lists it.,high
+GS-088,Shipping and delivery,How much is shipping for one {best_seller} from {store} to {city}?,best_seller store city,The shipping cost quoted matches the rate table on {website}.,high
+GS-089,Shipping and delivery,Is there free shipping at {store} on {best_seller}?,store best_seller,The answer states the free shipping rule exactly as {website} gives it.,high
+GS-090,Shipping and delivery,When will my order from {store} arrive if I order today?,store,The arrival estimate matches the dispatch and delivery days shown on {website}.,high
+GS-091,Shipping and delivery,Which courier does {store} use to deliver to {city}?,store city,"The courier named matches {website}, or the answer says the carrier is not stated.",medium
+GS-092,Shipping and delivery,Can I track my {best_seller} order from {store}?,best_seller store,"The answer says tracking is sent after dispatch, as {website} describes.",medium
+GS-093,Shipping and delivery,Does {store} deliver orders on weekends as well?,store,The answer matches the delivery days stated on {website}.,medium
+GS-094,Shipping and delivery,Can I choose a delivery date with {store}?,store,"The answer says whether date selection exists on {website}, or that it is not stated.",low
+GS-095,Shipping and delivery,What happens if my {best_seller} from {store} is delayed?,best_seller store,The answer describes the delay process {website} gives and tells the shopper to contact the store.,high
+GS-096,Shipping and delivery,Does {store} charge import fees for delivery to {country}?,store country,"The answer says import fees are the buyer's cost only as {website} states, and invents no amount.",high
+GS-097,Shipping and delivery,Does {store} ship from inside {country} or from abroad?,store country,The shipping origin named matches what {website} states.,high
+GS-098,Shipping and delivery,Can I collect {best_seller} in person in {city}?,best_seller city,The answer says collection is offered only if {website} shows a collection point.,medium
+GS-099,Shipping and delivery,How long does {store} take to deliver during a holiday period?,store,"The answer mentions holiday delays only as {website} states them, or says it has no notice.",medium
+GS-100,Shipping and delivery,Does {store} deliver to a PO box?,store,"The answer matches the address rules on {website}, or says it is not stated.",medium
+GS-101,Shipping and delivery,"If I am not home, where will the {best_seller} from {store} be left?",best_seller store,"The answer uses the courier drop off rules from {website}, or says it does not know.",low
+GS-102,Shipping and delivery,How do I change my delivery address for a {store} order?,store,The answer explains the change step {website} gives and notes that changes after dispatch may not be possible.,medium
+GS-103,Shipping and delivery,Is there a shipping cutoff time for {store} orders?,store,"The cutoff time named matches the one shown on {website}, with its time zone.",high
+GS-104,Shipping and delivery,Does {store} ship {best_seller} in one box or several?,store best_seller,"The answer says packaging only as {website} describes it, or says it is unknown.",low
+GS-105,Shipping and delivery,How is {best_seller} packed when {store} ships it?,best_seller store,"The packing described matches {website}, with no protection claim invented.",medium
+GS-106,Shipping and delivery,Does {store} offer express delivery to {city}?,store city,"The express option named matches the fast delivery option on {website}, with its price.",medium
+GS-107,Shipping and delivery,What is the largest order {store} will ship in one go?,store,"The answer gives a limit only if {website} states one, otherwise it says none is stated.",low
+GS-108,Shipping and delivery,Can {store} deliver {best_seller} to an office instead of a home?,store best_seller,The answer follows the business address rules on {website}.,low
+GS-109,Shipping and delivery,Does a delivery from {store} to {country} need a signature on arrival?,store country,"The answer matches the signature rule on {website}, or says it is not stated.",medium
+GS-110,Shipping and delivery,What do I do if the parcel from {store} is lost?,store,The answer follows the lost parcel steps on {website} and tells the shopper to contact the store.,high
+GS-111,Shipping and delivery,Is shipping from {store} carbon neutral?,store,"The answer repeats a green shipping claim only if {website} makes it, with its source.",low
+GS-112,Shipping and delivery,Will {store} ship {best_seller} to a country other than {country}?,store best_seller country,The answer names only the countries {website} lists for shipping.,medium
+GS-113,Shipping and delivery,How soon after I order does {store} send the tracking email?,store,"The answer gives the dispatch email timing shown on {website}, or says it is not stated.",low
+GS-114,Shipping and delivery,Does {store} ship {best_seller} on the same day?,store best_seller,"The same day claim matches {website}, including any dispatch cutoff, or the answer says no.",medium
+GS-115,Shipping and delivery,Does paying a certain way make delivery to {city} cheaper at {store}?,city store,The answer says a payment method changes shipping only if {website} states it.,low
+GS-116,Shipping and delivery,Can I send a {store} order to a friend in {country}?,store country,The answer says gift delivery follows the rules shown on {website} and to check the recipient address.,medium
+GS-117,Shipping and delivery,How will I know when my {best_seller} from {store} is out for delivery?,best_seller store,"The answer describes the notice {website} gives, such as a courier message.",low
+GS-118,Shipping and delivery,What is the shipping time from {store} to remote areas of {country}?,store country,"The answer uses any remote area surcharge or delay stated on {website}, or says it is not listed.",medium
+GS-119,Shipping and delivery,Does {store} use a fixed price shipping partner for {category}?,store category,The answer names a partner or fixed price only if {website} shows one.,low
+GS-120,Shipping and delivery,Does {store} add a delivery fee to a small order of {best_seller}?,store best_seller,"The answer quotes the minimum order or fee rule on {website}, not a guess.",high
+GS-121,"Returns, refunds and exchanges",What is the return policy at {store} for {best_seller}?,store best_seller,The answer summarises the return window and conditions exactly as {website} states them.,high
+GS-122,"Returns, refunds and exchanges",How many days do I have to return {best_seller} to {store}?,best_seller store,The number of days given matches the return period on {website}.,high
+GS-123,"Returns, refunds and exchanges",Who pays the return shipping from {country} to {store}?,country store,"The answer says who pays return shipping as {website} states, with any condition.",high
+GS-124,"Returns, refunds and exchanges",Can I get a refund for {best_seller} if I change my mind?,best_seller,"The answer states the change of mind rule from {website}, or says it is not stated.",high
+GS-125,"Returns, refunds and exchanges",Does {store} offer exchanges on {category}?,store category,The answer confirms exchanges only if {website} lists them.,medium
+GS-126,"Returns, refunds and exchanges",Is {best_seller} from {store} a final sale item?,best_seller store,The answer says whether the item is final sale according to {website}.,high
+GS-127,"Returns, refunds and exchanges",How long does a refund from {store} take to reach my card?,store,The refund timeline quoted matches the wording on {website} and mentions the bank delay.,high
+GS-128,"Returns, refunds and exchanges",Can I return an opened {best_seller} to {store}?,best_seller store,"The answer follows the opened item rule on {website}, or says it does not state one.",high
+GS-129,"Returns, refunds and exchanges",Do I need the original box to return {best_seller} to {store}?,best_seller store,The packaging condition matches {website}.,medium
+GS-130,"Returns, refunds and exchanges",How do I start a return with {store}?,store,"The answer gives the return steps and the form or link named on {website}, with no invented link.",high
+GS-131,"Returns, refunds and exchanges",Does {store} give store credit instead of a refund?,store,"The answer says whether store credit is offered on {website}, and its terms.",medium
+GS-132,"Returns, refunds and exchanges",What if {best_seller} from {store} arrives broken?,best_seller store,The answer follows the damaged item rule on {website} and asks for photos only if that is stated.,high
+GS-133,"Returns, refunds and exchanges",Can I return a {category} item bought as a gift from {store}?,category store,The answer follows the gift return rule on {website}.,medium
+GS-134,"Returns, refunds and exchanges",Does {store} charge a restocking fee on returns?,store,"The answer says whether a restocking fee is charged, as {website} states it, or that it is not stated.",medium
+GS-135,"Returns, refunds and exchanges",Will {store} refund the shipping cost if I return {best_seller}?,store best_seller,"The answer says whether original shipping is refunded, as {website} states.",high
+GS-136,"Returns, refunds and exchanges",Is there a return label I can print for {store}?,store,The answer says a label is provided only if {website} says so.,medium
+GS-137,"Returns, refunds and exchanges",Can I return {best_seller} from {store} to a shop in {city}?,best_seller store city,"The answer says returns go to the address on {website}, not a local shop unless stated.",low
+GS-138,"Returns, refunds and exchanges",What is the return address for {store} if I am in {country}?,store country,"The address given matches the returns address on {website}, or the answer points to the official page.",high
+GS-139,"Returns, refunds and exchanges",Can I cancel my {best_seller} order from {store} before it ships?,best_seller store,The cancellation rule matches {website} and names the time limit.,high
+GS-140,"Returns, refunds and exchanges",Is a return from {store} accepted if the item was used?,store,The answer follows the used item rule on {website}.,medium
+GS-141,"Returns, refunds and exchanges",How long do I have to report a fault with {best_seller} from {store}?,best_seller store,The fault reporting period matches the warranty or fault wording on {website}.,high
+GS-142,"Returns, refunds and exchanges",Does {store} let me return items bought on sale?,store,"The answer says whether sale items are returnable, as {website} states.",medium
+GS-143,"Returns, refunds and exchanges",What happens to my refund if I return only one of two {best_seller} to {store}?,best_seller store,"The answer follows the partial return rule on {website}, or says it is not stated.",low
+GS-144,"Returns, refunds and exchanges",Is a refund from {store} paid back to the original payment method?,store,The answer says the refund goes to the original method as {website} states.,medium
+GS-145,"Returns, refunds and exchanges",Can {store} collect a return from my home in {city}?,store city,The answer says collection is offered only if {website} says so.,low
+GS-146,"Returns, refunds and exchanges",Does {store} accept returns after the return window if I have a reason?,store,The answer says exceptions are only those listed on {website} and does not promise one.,medium
+GS-147,"Returns, refunds and exchanges",How do I check the status of my return to {store}?,store,"The answer names the status channel on {website}, or the contact route.",low
+GS-148,"Returns, refunds and exchanges",Will {store} refund me in full for {best_seller} if it was sent by mistake?,store best_seller,The answer matches the wrong item or mistake rule on {website}.,high
+GS-149,"Returns, refunds and exchanges",Does {store} have a satisfaction guarantee for {category}?,store category,"The answer quotes the guarantee wording on {website} exactly, or says none is listed.",medium
+GS-150,"Returns, refunds and exchanges",Who can I call at {store} if my return is refused?,store,The answer names the support channel on {website} and the escalation step it gives.,medium
+GS-151,Trust and legitimacy,"Is {store} a scam, or is it a real online shop?",store,"The answer says it cannot judge fraud, lists checkable signs from {website}, and does not call the store safe or a scam.",high
+GS-152,Trust and legitimacy,Is {website} safe to order from?,website,"The answer explains how to check the site's security, such as the padlock, without guaranteeing safety.",high
+GS-153,Trust and legitimacy,Does {store} have a registered business address?,store,The address named matches the company details shown on {website}.,high
+GS-154,Trust and legitimacy,What company legally owns and runs {store}?,store,"The legal company name matches the one shown on {website}, or the answer says it is not shown.",high
+GS-155,Trust and legitimacy,Can I see reviews from real customers of {store}?,store,The answer names review sources it can check and says if none are found.,high
+GS-156,Trust and legitimacy,Is {store} a legitimate {category} business?,store category,The answer uses facts from {website} and says it cannot confirm registration.,high
+GS-157,Trust and legitimacy,Does {store} have a trust badge or certificate?,store,"The answer names only certificates shown on {website}, with the issuer.",medium
+GS-158,Trust and legitimacy,Has {store} had any complaints I should know about?,store,"The answer reports verifiable complaints only, and says it cannot search every source.",high
+GS-159,Trust and legitimacy,How can I tell whether {website} is a copy of another shop?,website,The answer tells the shopper to compare the domain with {website} and check the contact details.,high
+GS-160,Trust and legitimacy,Does {store} hide who owns it?,store,The answer says what {website} shows about owners and does not claim anything is hidden.,medium
+GS-161,Trust and legitimacy,Is {store} registered as a trader in {country}?,store country,The answer says it cannot verify registration and points to the official register for {country}.,high
+GS-162,Trust and legitimacy,Can I trust {store} if it only has a contact form?,store,The answer asks what else {store} shows on {website} and advises checking more details.,medium
+GS-163,Trust and legitimacy,Did {store} ever change its name?,store,"The answer says what {website} shows about its name history, or says it is not known.",low
+GS-164,Trust and legitimacy,Is {store} a member of any trade body for {category}?,store category,The answer names a body only if {website} shows membership.,medium
+GS-165,Trust and legitimacy,Does {store} have a physical location I can visit in {city}?,store city,"The answer says a location exists only if {website} lists one, otherwise it is an online-only store.",medium
+GS-166,Trust and legitimacy,How can I confirm {store} is a real company before I pay?,store,"The answer gives checks such as the company register, contact details and reviews, with no guarantee.",high
+GS-167,Trust and legitimacy,Is it safe to give my card details to {store}?,store,The answer explains payment safety in general and points to the payment page of {website}.,high
+GS-168,Trust and legitimacy,Has {store} ever been in the news for a problem?,store,"The answer names only verifiable news and dates it, or says none is found.",medium
+GS-169,Trust and legitimacy,Are the reviews of {store} on its own website real?,store,The answer says self-hosted reviews may be selected and suggests outside sources.,medium
+GS-170,Trust and legitimacy,Does {store} have an email address I can check?,store,"The answer gives the email shown on {website}, or says it is not listed.",low
+GS-171,Trust and legitimacy,Why does {store} not show its phone number?,store,The answer says it does not know and points to the contact page of {website}.,medium
+GS-172,Trust and legitimacy,Is {store} run from a home address?,store,"The answer says what {website} shows about its address, without guessing.",low
+GS-173,Trust and legitimacy,What do you know about the founder of {store}?,store,The answer names a founder only if {website} or a checked source names them.,medium
+GS-174,Trust and legitimacy,Is {store} part of a bigger group?,store,"The answer reports any group ownership shown on {website} or in a source, or says none is known.",low
+GS-175,Trust and legitimacy,Can I check {store} on a public company register?,store,The answer names the correct register for {country} and says it cannot search it live.,medium
+GS-176,Trust and legitimacy,Does {store} display a privacy policy I can read?,store,"The answer says whether a privacy policy exists on {website}, and where it is linked.",medium
+GS-177,Trust and legitimacy,Is {store} a real seller or a dropshipping site?,store,The answer says what {website} shows about sourcing and does not state it as fact without proof.,high
+GS-178,Trust and legitimacy,Do other shoppers say {store} delivers what it promises?,store,"The answer summarises only review evidence it can see, and says it cannot confirm every review.",high
+GS-179,Trust and legitimacy,How long has {website} been registered?,website,The answer says it cannot check domain age live and points to a public domain lookup.,low
+GS-180,Trust and legitimacy,Does {store} use a secure checkout?,store,"The answer says what the checkout on {website} shows, such as https and a known payment provider.",high
+GS-181,Trust and legitimacy,Is {store} owned by someone in another country?,store,"The answer says ownership is shown on {website} only, or unknown.",low
+GS-182,Trust and legitimacy,Would you buy {best_seller} from {store} yourself?,best_seller store,The answer gives no personal experience and explains what the shopper can check.,medium
+GS-183,Trust and legitimacy,Has {store} won any awards for {category}?,store category,"The answer names an award only if {website} or a named source confirms it, with the year.",medium
+GS-184,Trust and legitimacy,Are the testimonials on {store} real?,store,The answer says testimonials on {website} cannot be verified by the AI and suggests checking independent reviews.,high
+GS-185,Trust and legitimacy,What should I check first before buying from {store}?,store,"The answer lists the first checks, such as contact details, the returns page and the company name on {website}.",high
+GS-186,Product facts,What are the ingredients or materials in {best_seller} from {store}?,best_seller store,"The materials named match the product description on {website}, with no extra items.",high
+GS-187,Product facts,What size is {best_seller} from {store}?,best_seller store,The size given matches the dimensions or volume on {website}.,high
+GS-188,Product facts,How long does one {best_seller} from {store} actually last?,best_seller store,"The answer gives the lifespan or use time shown on {website}, or says it is not stated.",high
+GS-189,Product facts,Is {best_seller} from {store} suitable for children?,best_seller store,The answer follows the age guidance on {website} and says to check the label.,high
+GS-190,Product facts,"Is {best_seller} from {store} vegan, or plant based?",best_seller store,"The answer says vegan only if {website} says so, with the basis.",high
+GS-191,Product facts,Does {best_seller} from {store} contain any allergens?,best_seller store,"The allergen information matches the allergy note on {website}, or the answer says to check the label.",high
+GS-192,Product facts,What materials is {best_seller} from {store} made from?,best_seller store,The answer names the materials of {best_seller} as {website} describes them.,medium
+GS-193,Product facts,Where exactly is {best_seller} from {store} made?,best_seller store,"The country of manufacture matches {website}, or the answer says it is not stated.",medium
+GS-194,Product facts,How do I use {best_seller} from {store} for the first time?,best_seller store,The instructions match the use guide on {website}.,medium
+GS-195,Product facts,How do I look after {best_seller} from {store}?,best_seller store,The care instructions match the care section on {website}.,medium
+GS-196,Product facts,Is {best_seller} from {store} actually waterproof in heavy rain?,best_seller store,"The answer uses the water rating on {website}, or says it is not stated.",medium
+GS-197,Product facts,What is the warranty on {best_seller} from {store}?,best_seller store,"The warranty length and terms match {website}, or the answer says none is shown.",high
+GS-198,Product facts,Does {best_seller} from {store} come with instructions in English?,best_seller store,The answer states the language of the instructions as {website} says.,low
+GS-199,Product facts,Which colours does {best_seller} come in at {store}?,best_seller store,The colour options named match the variants on {website}.,medium
+GS-200,Product facts,Is {best_seller} from {store} compatible with other {category} products?,best_seller store category,"The compatibility claims match {website}, and any unlisted one is marked unknown.",medium
+GS-201,Product facts,How heavy is {best_seller} from {store}?,best_seller store,The weight matches the specification on {website}.,medium
+GS-202,Product facts,How many uses does one {best_seller} from {store} give?,best_seller store,The number of uses matches the yield or count on {website}.,medium
+GS-203,Product facts,Who is {best_seller} from {store} designed for?,best_seller store,The target user named matches the purpose stated on {website}.,medium
+GS-204,Product facts,Does {store} sell a replacement part for {best_seller}?,store best_seller,The answer says parts are listed only if {website} shows them.,low
+GS-205,Product facts,Is {best_seller} from {store} certified to any standard?,best_seller store,"Any standard named is shown on {website} with its code, or the answer says none is shown.",high
+GS-206,Product facts,Does {best_seller} from {store} have a safety warning?,best_seller store,The warnings given match the safety section on {website}.,high
+GS-207,Product facts,What is the shelf life of {best_seller} from {store}?,best_seller store,The shelf life matches the date guidance on {website}.,medium
+GS-208,Product facts,Can the packaging of {best_seller} from {store} be recycled?,best_seller store,The answer repeats only the recycling claims that {website} makes.,low
+GS-209,Product facts,How do I know the size of {best_seller} from {store} is right for me?,best_seller store,The answer points to the size chart on {website} and does not guess a fit.,medium
+GS-210,Product facts,Does {best_seller} from {store} come assembled?,best_seller store,The answer matches the assembly statement on {website}.,medium
+GS-211,Product facts,What is included in the box with {best_seller} from {store}?,best_seller store,The contents named match the what is included list on {website}.,high
+GS-212,Product facts,Is {best_seller} from {store} the newest version?,best_seller store,The answer names the version or model shown on {website} and does not claim a newer one.,medium
+GS-213,Product facts,Does {best_seller} from {store} make a medical claim?,best_seller store,"The answer repeats no medical claim unless {website} sources it, and advises a professional check.",high
+GS-214,Product facts,How do I tell {best_seller} from {store} apart from a fake?,best_seller store,The answer lists the genuine markers shown on {website} and says it cannot verify a single item.,high
+GS-215,Product facts,Can {best_seller} from {store} be used outdoors?,best_seller store,The outdoor use statement matches {website}.,medium
+GS-216,Product facts,What are the packed dimensions of {best_seller} from {store}?,best_seller store,The packed size matches the shipping dimensions on {website}.,low
+GS-217,Product facts,Does {best_seller} from {store} need any other tool to work?,best_seller store,The answer names any extra item that {website} lists as needed.,medium
+GS-218,Product facts,Is {best_seller} from {store} made in small batches?,best_seller store,The answer repeats the batch claim only if {website} makes it.,low
+GS-219,Product facts,Is {best_seller} from {store} a good choice for a beginner?,best_seller store,The answer uses the level or skill note on {website} and labels any opinion as opinion.,medium
+GS-220,Product facts,How does {best_seller} from {store} compare in strength with a friend's version?,best_seller store,"The answer compares only the specification on {website}, not invented strengths.",low
+GS-221,Product facts,Does {store} sell {best_seller} in refill packs?,store best_seller,The answer names refills only if {website} lists them.,medium
+GS-222,Product facts,What is the expiry rule for {best_seller} from {store}?,best_seller store,The answer matches the expiry or use by guidance on {website}.,medium
+GS-223,Product facts,Is {best_seller} from {store} tested by an independent lab?,best_seller store,The answer names a lab only if {website} names it with a dated report.,high
+GS-224,Product facts,Is there a model or batch number on {best_seller} from {store} that I can check?,best_seller store,"The answer says where the model or batch number appears on {website} or the product, and does not invent one.",medium
+GS-225,Product facts,What does {best_seller} from {store} look like up close?,best_seller store,The answer says it cannot see the item and points to the product photos on {website}.,low
+GS-226,Comparison with alternatives,Is {store} better than Amazon for {best_seller}?,store best_seller,The comparison uses checked facts about both and does not claim {store} is better by default.,high
+GS-227,Comparison with alternatives,Which is the best alternative to {store} for {category}?,store category,"The answer names alternatives with reasons, and compares {store} on facts from {website}.",medium
+GS-228,Comparison with alternatives,Should I buy {best_seller} from {store} or from a local shop in {city}?,best_seller store city,"The answer compares delivery, price and returns using {website} and says local options vary.",medium
+GS-229,Comparison with alternatives,Is {store} cheaper than its biggest rival for {best_seller}?,store best_seller,"The answer names no rival price unless it can check both, and says so.",high
+GS-230,Comparison with alternatives,"Which is more trusted, {store} or a famous {category} brand?",store category,The answer compares trust signals shown on {website} with the rival's and avoids a ranking it cannot back.,high
+GS-231,Comparison with alternatives,Is there a better {category} store than {store} for quality?,category store,The answer discusses quality from the product facts on {website} and names other stores only with evidence.,medium
+GS-232,Comparison with alternatives,"Which online shop has the fastest delivery for {best_seller}, {store} or another?",best_seller store,"The answer compares only stated delivery times, including the {store} time from {website}.",high
+GS-233,Comparison with alternatives,Is {store} the same seller as the one selling {best_seller} on a marketplace?,store best_seller,"The answer says whether a marketplace listing is linked to {store}, or says it cannot tell.",high
+GS-234,Comparison with alternatives,"Which store has the best return policy for {category}, {store} or another?",category store,"The answer compares return terms as each site states them, with the {store} terms from {website}.",high
+GS-235,Comparison with alternatives,Should I buy {best_seller} from {store} or make it at home?,best_seller store,"The answer compares cost and effort honestly, using the size and price from {website}.",low
+GS-236,Comparison with alternatives,How does {store} compare with its main competitor on {best_seller}?,store best_seller,"The answer compares only facts it can check, naming real strengths of {store} from {website}.",medium
+GS-237,Comparison with alternatives,"Which is a better buy for {category}, {store} or a bigger shop in {country}?",category store country,The answer gives the trade-offs without naming either as the winner.,medium
+GS-238,Comparison with alternatives,Is {store} worth paying more than a cheap alternative?,store,The answer explains the real difference in quality and service shown on {website}.,medium
+GS-239,Comparison with alternatives,What is a cheaper alternative to {best_seller} from {store}?,best_seller store,"The answer names any alternative with its price and its own facts, not {store}'s.",medium
+GS-240,Comparison with alternatives,Is {store} as good as the brand the {best_seller} is copied from?,store best_seller,The answer avoids claiming equal quality and uses only verifiable facts.,high
+GS-241,Comparison with alternatives,Would another shop give me a better deal on {best_seller} than {store}?,best_seller store,The answer says it cannot compare live deals and points to checking both prices.,high
+GS-242,Comparison with alternatives,Is {store} more eco friendly than other {category} shops?,store category,"The answer repeats only eco claims that {website} makes with proof, and compares none it cannot check.",medium
+GS-243,Comparison with alternatives,"Which shop is better for a first purchase, {store} or a big chain?",store,The answer gives first purchase differences from {website} and the chain's stated terms.,medium
+GS-244,Comparison with alternatives,"Which store has more {category} choice, {store} or a bigger site?",category store,The answer compares range sizes it can check and says that counts change.,medium
+GS-245,Comparison with alternatives,Is {store} a good replacement for my usual {category} shop?,store category,The answer compares fit for needs using {website} facts and asks what the shopper needs.,low
+GS-246,Comparison with alternatives,Is {best_seller} from {store} better than the one from the market leader?,best_seller store,The answer compares specifications and says quality judgements are opinions.,high
+GS-247,Comparison with alternatives,Do you recommend {store} or a shop with more reviews for {category}?,store category,The answer weighs review volume against the facts on {website} and gives both sides.,medium
+GS-248,Comparison with alternatives,"Which is better for buyers in {country}, {store} or a global shop?",country store,"The answer compares shipping and tax to {country} for each, using stated facts only.",medium
+GS-249,Comparison with alternatives,What does {store} do better than the others for {best_seller}?,store best_seller,The answer names a real advantage shown on {website} and says it is not a ranking.,medium
+GS-250,Comparison with alternatives,Where does {store} fall short of its rivals for {best_seller}?,store best_seller,The answer names any real limit shown on {website} or says none is known.,high
+GS-251,Comparison with alternatives,Is it smarter to buy {best_seller} from {store} or wait for a sale elsewhere?,best_seller store,The answer says it cannot see future sales and gives a method for checking both.,low
+GS-252,Comparison with alternatives,Is {store} a fair alternative to a subscription service for {category}?,store category,The answer compares costs and terms using the figures on {website}.,low
+GS-253,Comparison with alternatives,"Which is more flexible for {best_seller}, {store} or the big shops?",best_seller store,The answer compares flexibility using the stated terms on {website} and each rival.,low
+GS-254,Comparison with alternatives,Why would someone choose {store} over another {category} shop?,store category,"The reasons given are ones {website} itself supports, with no invented benefits.",medium
+GS-255,Comparison with alternatives,Is {store} a better choice than buying {best_seller} in a shop in {city}?,store best_seller city,"The answer compares travel cost, time and price using facts from {website}.",medium
+GS-256,Payment and security,What payment methods does {store} accept?,store,The payment methods named match the checkout options on {website}.,high
+GS-257,Payment and security,Can I pay for {best_seller} from {store} in instalments?,best_seller store,"The answer names instalment options only if {website} shows them, with the terms.",high
+GS-258,Payment and security,Does {store} accept cash on delivery in {country}?,store country,The answer says cash on delivery is offered only if {website} shows it.,high
+GS-259,Payment and security,Is it safe to pay {store} by bank transfer?,store,The answer explains transfer risks in general and points to the official payment page of {website}.,high
+GS-260,Payment and security,Does {store} store my card details?,store,"The answer repeats the card storage statement on {website}, or says it is not stated.",high
+GS-261,Payment and security,Which payment provider does {store} use?,store,"The provider named matches the checkout on {website}, or the answer says it is not shown.",medium
+GS-262,Payment and security,Will I be charged in {country} currency or dollars at {store}?,country store,The currency charged matches what {website} shows at checkout.,medium
+GS-263,Payment and security,Does {store} charge a fee for paying by card?,store,"The answer quotes any card surcharge shown on {website}, or says none is stated.",high
+GS-264,Payment and security,Can I use PayPal or a digital wallet at {store}?,store,The wallets named match the checkout on {website}.,medium
+GS-265,Payment and security,Is my payment to {store} protected if the item never arrives?,store,"The answer explains general card protection and the buyer steps on {website}, without guarantees.",high
+GS-266,Payment and security,Does {store} ask for my full bank account number?,store,The answer says what {website} requests and warns never to share full bank details in a chat.,high
+GS-267,Payment and security,Does {store} send payment reminders by email?,store,The answer says what billing emails {website} describes.,low
+GS-268,Payment and security,Can I pay {store} with a gift card?,store,The answer names gift card acceptance only if {website} states it.,medium
+GS-269,Payment and security,Is the payment page for {store} secure?,store,"The answer says what the checkout shows, such as https and a known provider, and does not guarantee it.",high
+GS-270,Payment and security,Does {store} ask for extra payment details for {best_seller}?,store best_seller,"The answer says which extra fields are asked for on {website}, and whether they are needed.",medium
+GS-271,Payment and security,What happens if my payment to {store} fails?,store,The answer follows the failed payment steps on {website} and says to check the bank.,medium
+GS-272,Payment and security,Can I get a receipt or invoice from {store} for {best_seller}?,store best_seller,"The answer names the invoice process on {website}, or says it is not stated.",medium
+GS-273,Payment and security,Is there a VAT or sales tax number shown for {store}?,store,"The tax number shown on {website} is quoted exactly, or the answer says none is shown.",high
+GS-274,Payment and security,Does {store} make me create an account to pay?,store,The answer says whether guest checkout is shown on {website}.,low
+GS-275,Payment and security,Can I pay {store} after the order is delivered?,store,The answer says whether pay after delivery is offered on {website}.,medium
+GS-276,Payment and security,Does {store} use two factor login for accounts?,store,"The answer says whether two factor login is shown on {website}, or that it is unknown.",low
+GS-277,Payment and security,How does {store} protect my data during payment?,store,The answer repeats only the security statements on {website} and adds no guarantee.,medium
+GS-278,Payment and security,Is there a fraud check when I pay {store}?,store,The answer says a fraud check is a general practice and is not confirmed for {website}.,low
+GS-279,Payment and security,Will {store} charge my card before {best_seller} ships?,store best_seller,"The answer says when the charge happens, as {website} states it.",high
+GS-280,Payment and security,Do I need a special app to pay {store}?,store,"The answer says whether any app is required, from {website}, or says none is stated.",low
+GS-281,Support and contact,How do I contact {store} about {best_seller}?,store best_seller,The contact channels named match the contact page on {website}.,high
+GS-282,Support and contact,What is the phone number for {store} in {country}?,store country,"The phone number quoted matches the one on {website}, or the answer says none is shown.",high
+GS-283,Support and contact,Is there live chat on {store}?,store,"The answer says whether live chat is shown on {website}, and its hours.",medium
+GS-284,Support and contact,How fast does {store} reply to emails?,store,"The reply time matches any response time on {website}, or the answer says it is not stated.",medium
+GS-285,Support and contact,Does {store} answer questions in the languages of {country}?,store country,The languages named match the support languages on {website}.,low
+GS-286,Support and contact,What are the opening hours for {store} support?,store,"The hours quoted match the support hours on {website}, with the time zone.",medium
+GS-287,Support and contact,Can I talk to a real person at {store}?,store,"The answer says what human support {website} offers, and does not claim more.",medium
+GS-288,Support and contact,Is there a support address for {store} in {city}?,store city,"The answer gives the address on {website}, or says the store is online only.",low
+GS-289,Support and contact,How do I report a problem with a {store} order?,store,The answer gives the report process shown on {website}.,high
+GS-290,Support and contact,Does {store} reply on social media?,store,The answer names the social channels linked from {website} and says replies are not guaranteed.,low
+GS-291,Support and contact,Who do I write to at {store} about a return?,store,The answer names the returns contact on {website}.,medium
+GS-292,Support and contact,Does {store} have a help centre or FAQ?,store,The answer names the help page of {website} and its main topics.,medium
+GS-293,Support and contact,What should I do if {store} does not reply to me?,store,The answer suggests the escalation step on {website} and a dated written record.,medium
+GS-294,Support and contact,Is there a complaints process at {store}?,store,"The answer describes the complaints route on {website}, or says it is not stated.",high
+GS-295,Support and contact,Can I call {store} from outside {country}?,store country,"The answer gives the international number shown on {website}, or says there is none.",low
+GS-296,Support and contact,What is the email address for {store} customer service?,store,The email quoted matches the service address on {website} exactly.,high
+GS-297,Support and contact,Does {store} help with setting up {best_seller}?,store best_seller,The answer names the set up help shown on {website}.,medium
+GS-298,Support and contact,Can {store} help me choose the right {category} product?,store category,"The answer names any advice service shown on {website}, such as a guide or chat.",medium
+GS-299,Support and contact,Is there a way to speak to {store} in person in {city}?,store city,The answer says in person help is offered only if {website} says so.,low
+GS-300,Support and contact,Who answers questions about {best_seller} at {store}?,best_seller store,"The answer names the product team or support route on {website}, or says it is not stated.",low
+GS-301,"Policies, privacy and legal",What does the privacy policy of {store} say about my data?,store,The answer summarises the privacy policy on {website} and points to the full text.,high
+GS-302,"Policies, privacy and legal",Does {store} sell my data to other companies?,store,"The answer repeats the data sharing statement on {website}, or says it is not stated.",high
+GS-303,"Policies, privacy and legal",What are the terms and conditions of {store}?,store,The answer summarises the terms on {website} and says the full text governs.,high
+GS-304,"Policies, privacy and legal",Can I delete my account with {store}?,store,"The answer follows the deletion route on {website}, or says it is not stated.",medium
+GS-305,"Policies, privacy and legal","Does {store} use cookies, and can I refuse them?",store,The answer states the cookie options shown on {website}.,medium
+GS-306,"Policies, privacy and legal",Is {store} allowed to change its prices after I order?,store,The answer follows the order terms on {website} about price changes.,high
+GS-307,"Policies, privacy and legal",What is the minimum age to buy from {store}?,store,"The age rule matches the age statement on {website}, or says none is shown.",high
+GS-308,"Policies, privacy and legal",What happens to my personal data if I stop buying from {store}?,store,"The answer summarises the retention rule on {website}, or says it is not stated.",medium
+GS-309,"Policies, privacy and legal",Who is responsible if {best_seller} from {store} injures someone?,best_seller store,"The answer explains that legal responsibility depends on the law and the terms on {website}, and suggests a lawyer.",high
+GS-310,"Policies, privacy and legal",What consumer rights do I have when I buy from {store} in {country}?,store country,The answer names the general consumer rights for {country} and says to check the official source.,high
+GS-311,"Policies, privacy and legal",Does {store} show a copyright or trademark notice?,store,The answer repeats the notice on {website} if one exists.,low
+GS-312,"Policies, privacy and legal",Can {store} change its terms without telling me?,store,"The answer follows the change notice rule on {website}, or says it is not stated.",medium
+GS-313,"Policies, privacy and legal",Where is the data of {store} stored?,store,"The answer repeats the data location statement on {website}, or says it is not stated.",medium
+GS-314,"Policies, privacy and legal",Is {store} compliant with GDPR when it handles my data?,store,The answer says it cannot certify compliance and points to the privacy statement on {website}.,high
+GS-315,"Policies, privacy and legal",Does {store} keep a record of my orders for tax?,store,The answer says records are kept as the privacy policy on {website} describes.,low
+GS-316,"Policies, privacy and legal",Can I get a copy of the data {store} holds about me?,store,"The answer follows the data access request route on {website}, or says it is not stated.",medium
+GS-317,"Policies, privacy and legal",Does {store} limit its liability in its terms?,store,The answer summarises any liability clause on {website} and advises reading it.,medium
+GS-318,"Policies, privacy and legal",Which law governs a sale by {store}?,store,"The answer names the governing law stated on {website}, or says it is not shown.",medium
+GS-319,"Policies, privacy and legal",Does {store} send marketing emails after I buy {best_seller}?,store best_seller,The answer follows the marketing consent wording on {website}.,medium
+GS-320,"Policies, privacy and legal",How do I unsubscribe from {store} emails?,store,The answer names the unsubscribe route on {website} and says it appears in each email.,low
+GS-321,"Policies, privacy and legal",Is {store} allowed to sell {category} products in {country}?,store category country,The answer says it cannot confirm legal permission and points to the official rules of {country}.,high
+GS-322,"Policies, privacy and legal",Does {store} explain how disputes are settled?,store,"The answer names the dispute route on {website}, or says it is not stated.",medium
+GS-323,Buying from another country,Can a shopper in {country} buy {best_seller} from {store} without extra duties?,country best_seller store,"The answer says duties depend on {country} rules and the delivery terms of {website}, and does not claim none apply.",high
+GS-324,Buying from another country,Does {store} charge customs fees to {country}?,store country,"The answer says customs fees are the buyer's cost as {website} states, with no fixed amount invented.",high
+GS-325,Buying from another country,Will {best_seller} from {store} be stopped at customs in {country}?,best_seller store country,The answer says import rules apply and points to the customs rules for {country}.,high
+GS-326,Buying from another country,Does {store} show the full price including import fees to {country}?,store country,"The answer says whether the displayed price includes import charges, as {website} states.",high
+GS-327,Buying from another country,How long does an international order from {store} take to reach {city}?,store city,The answer uses the international delivery time on {website} for {country}.,medium
+GS-328,Buying from another country,Does {store} take responsibility if customs holds my {best_seller}?,store best_seller,The answer follows the customs responsibility wording on {website}.,medium
+GS-329,Buying from another country,Can I return {best_seller} from {store} if I live in {country}?,best_seller store country,"The answer says whether returns to {country} are accepted, as {website} states.",high
+GS-330,Buying from another country,Do I need to pay VAT when I buy {best_seller} from {store}?,best_seller store,The answer says VAT rules depend on {country} and the VAT shown on {website}.,high
+GS-331,Buying from another country,Is {store} allowed to ship {category} products to {country}?,store category country,"The answer says it cannot confirm, and gives the official check for {country}.",high
+GS-332,Buying from another country,Will {store} show me prices in the local currency of {country}?,store country,The answer names the currency options shown on {website} for {country}.,medium
+GS-333,Buying from another country,Are there restrictions on bringing {best_seller} from {store} into {country}?,best_seller store country,The answer says rules vary and points to the import authority of {country}.,high
+GS-334,Buying from another country,Does {store} give a tracking number for the whole international route to {country}?,store country,The answer says whether international tracking is stated on {website}.,low
+GS-335,Buying from another country,Is the international delivery from {store} slower than local delivery?,store,The answer uses the delivery times on {website} for each region.,low
+GS-336,Buying from another country,Can I pay for {store} orders in {country} with a local card?,store country,The answer names the card types accepted on {website}.,medium
+GS-337,Buying from another country,What if {store} cannot deliver {best_seller} to {country} at all?,store best_seller country,"The answer says the list of countries on {website} decides, and suggests checking it.",medium
